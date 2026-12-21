@@ -1,0 +1,643 @@
+VALIDATION SAMPLE OF THE MATCHING RULE (later acceptance), drawn at random with seed 20261220.
+Rule: a paper not accepted at ICLR counts as later accepted if a paper accepted at one of the twenty venues
+shares an author with it and either has cosine similarity >= 0.55 (title + abstract) or the same title.
+In the sample of 19,878 papers: 4,571 matched (4,412 by text, 159 by title only).
+
+HOW THE PAIRS WERE READ
+  MATCHED, 100 pairs: all 100 are the same work; 54 keep practically the same title, 46 have a changed title.
+  NOT MATCHED, shared author, similarity 0.45-0.55, 60 of 445 pairs: the same work in at least 50;
+     clearly different works: 5, 15, 16, 21, 46; doubtful: 2, 10, 23, 43, 55.
+  NOT MATCHED, shared author, similarity 0.35-0.45, 40 of 516 pairs: the same work in at least 20;
+     probably the same: 14, 17, 20, 28, 36; different or probably different: 8, 9, 11, 12, 16, 22, 24, 26, 27, 29, 30, 31, 35, 39; doubtful: 37.
+  NOT MATCHED, similarity >= 0.55 and no shared author although both records list authors, all 8 pairs:
+     the same work in 7 (author names written differently); different: 3.
+Each entry: A = ICLR submission, B = the accepted paper (titles; the abstracts that were also read are not reproduced here).
+
+===== MATCHED: sample 100 of 4571
+[1] ICLR 2021 -> icml 2021 | sim 0.87 | shared authors 4 (ICLR lists 5, other lists 5) | rule text
+   A: Gradient-based tuning of Hamiltonian Monte Carlo hyperparameters
+   B: A Gradient Based Strategy for Hamiltonian Monte Carlo Hyperparameter Optimization
+[2] ICLR 2021 -> icml 2021 | sim 0.97 | shared authors 4 (ICLR lists 6, other lists 6) | rule text
+   A: LIME: Learning Inductive Bias for Primitives of Mathematical Reasoning
+   B: LIME: Learning Inductive Bias for Primitives of Mathematical Reasoning
+[3] ICLR 2021 -> aaai 2022 | sim 0.89 | shared authors 3 (ICLR lists 4, other lists 4) | rule text
+   A: Causal Inference Q-Network: Toward Resilient Reinforcement Learning
+   B: Training a Resilient Q-network against Observational Interference
+[4] ICLR 2021 -> icml 2021 | sim 0.86 | shared authors 2 (ICLR lists 5, other lists 5) | rule text
+   A: Blind Pareto Fairness and Subgroup Robustness
+   B: Blind Pareto Fairness and Subgroup Robustness
+[5] ICLR 2021 -> nips 2021 | sim 0.85 | shared authors 5 (ICLR lists 5, other lists 5) | rule text
+   A: Automatic Data Augmentation for Generalization in Reinforcement Learning
+   B: Automatic Data Augmentation for Generalization in Reinforcement Learning
+[6] ICLR 2021 -> aaai 2022 | sim 0.93 | shared authors 3 (ICLR lists 3, other lists 3) | rule text
+   A: Beyond GNNs: A Sample Efficient Architecture for Graph Problems
+   B: Beyond GNNs: An Efficient Architecture for Graph Problems
+[7] ICLR 2021 -> iccv 2021 | sim 0.61 | shared authors 2 (ICLR lists 2, other lists 2) | rule text
+   A: GRF: Learning a General Radiance Field for 3D Scene Representation and Rendering
+   B: GRF: Learning a General Radiance Field for 3D Representation and Rendering
+[8] ICLR 2021 -> icml 2021 | sim 0.58 | shared authors 4 (ICLR lists 4, other lists 4) | rule text
+   A: Provable Fictitious Play for General Mean-Field Games
+   B: Learning While Playing in Mean-Field Games: Convergence and Optimality
+[9] ICLR 2021 -> wacv 2022 | sim 0.91 | shared authors 3 (ICLR lists 3, other lists 3) | rule text
+   A: Learning to Generate the Unknowns for Open-set Domain Adaptation
+   B: Learning To Generate the Unknowns as a Remedy to the Open-Set Domain Shift
+[10] ICLR 2021 -> cvpr 2022 | sim 0.57 | shared authors 3 (ICLR lists 3, other lists 5) | rule text
+   A: Action Concept Grounding Network for Semantically-Consistent Video Generation
+   B: Modular Action Concept Grounding in Semantic Video Prediction
+[11] ICLR 2021 -> nips 2021 | sim 0.83 | shared authors 6 (ICLR lists 6, other lists 7) | rule text
+   A: Bridging the Imitation Gap by Adaptive Insubordination
+   B: Bridging the Imitation Gap by Adaptive Insubordination
+[12] ICLR 2021 -> iclr 2022 | sim 0.64 | shared authors 3 (ICLR lists 3, other lists 3) | rule text
+   A: Open-world Semi-supervised Learning
+   B: Open-World Semi-Supervised Learning
+[13] ICLR 2021 -> icml 2021 | sim 0.98 | shared authors 2 (ICLR lists 2, other lists 2) | rule text
+   A: BASGD: Buffered Asynchronous SGD for Byzantine Learning
+   B: BASGD: Buffered Asynchronous SGD for Byzantine Learning
+[14] ICLR 2022 -> icml 2022 | sim 0.72 | shared authors 6 (ICLR lists 6, other lists 6) | rule text
+   A: Self-Organized Polynomial-time Coordination Graphs
+   B: Self-Organized Polynomial-Time Coordination Graphs
+[15] ICLR 2022 -> nips 2022 | sim 0.76 | shared authors 2 (ICLR lists 2, other lists 2) | rule text
+   A: Data-Efficient Augmentation for Training Neural Networks
+   B: Data-Efficient Augmentation for Training Neural Networks
+[16] ICLR 2022 -> cvpr 2022 | sim 0.83 | shared authors 3 (ICLR lists 5, other lists 5) | rule text
+   A: Overcoming Label Ambiguity with Multi-label Iterated Learning
+   B: Multi-Label Iterated Learning for Image Classification With Label Ambiguity
+[17] ICLR 2022 -> nips 2022 | sim 0.71 | shared authors 6 (ICLR lists 6, other lists 6) | rule text
+   A: On the Safety of Interpretable Machine Learning: A Maximum Deviation Approach
+   B: On the Safety of Interpretable Machine Learning: A Maximum Deviation Approach
+[18] ICLR 2022 -> nips 2022 | sim 0.79 | shared authors 10 (ICLR lists 10, other lists 10) | rule text
+   A: Sequence-to-sequence modeling for action identification at high temporal resolution
+   B: StrokeRehab: A Benchmark Dataset for Sub-second Action Identification
+[19] ICLR 2022 -> uai 2022 | sim 0.99 | shared authors 2 (ICLR lists 2, other lists 2) | rule text
+   A: Pareto Navigation Gradient Descent: a First Order Algorithm for Optimization in Pareto Set
+   B: Pareto navigation gradient descent: a first-order algorithm for optimization in pareto set
+[20] ICLR 2022 -> nips 2022 | sim 0.65 | shared authors 7 (ICLR lists 7, other lists 7) | rule text
+   A: Thinking Deeper With Recurrent Networks: Logical Extrapolation Without Overthinking
+   B: End-to-end Algorithm Synthesis with Recurrent Networks: Extrapolation without Overthinking
+[21] ICLR 2022 -> ijcai 2023 | sim 0.93 | shared authors 3 (ICLR lists 4, other lists 3) | rule text
+   A: IID-GAN: an IID Sampling Perspective for Regularizing Mode Collapse
+   B: IID-GAN: an IID Sampling Perspective for Regularizing Mode Collapse
+[22] ICLR 2022 -> aaai 2023 | sim 0.91 | shared authors 9 (ICLR lists 10, other lists 14) | rule text
+   A: Learning to Shape Rewards using a Game of Two Partners
+   B: Learning to Shape Rewards Using a Game of Two Partners
+[23] ICLR 2022 -> icml 2022 | sim 0.93 | shared authors 3 (ICLR lists 3, other lists 3) | rule text
+   A: Certified Adversarial Robustness Under the Bounded Support Set
+   B: Certified Adversarial Robustness Under the Bounded Support Set
+[24] ICLR 2022 -> icml 2022 | sim 0.99 | shared authors 4 (ICLR lists 4, other lists 4) | rule text
+   A: Modeling Adversarial Noise for Adversarial Defense
+   B: Modeling Adversarial Noise for Adversarial Training
+[25] ICLR 2022 -> icml 2023 | sim 0.96 | shared authors 3 (ICLR lists 3, other lists 3) | rule text
+   A: Adversarial Collaborative Learning on Non-IID Features
+   B: Adversarial Collaborative Learning on Non-IID Features
+[26] ICLR 2022 -> uai 2022 | sim 0.81 | shared authors 5 (ICLR lists 5, other lists 5) | rule text
+   A: How to Improve Sample Complexity of SGD over Highly Dependent Data?
+   B: Data sampling affects the complexity of online SGD over dependent data
+[27] ICLR 2023 -> iccv 2023 | sim 0.81 | shared authors 5 (ICLR lists 5, other lists 5) | rule text
+   A: Prompt Tuning with Prompt-aligned Gradient for Vision-Language Models
+   B: Prompt-aligned Gradient for Prompt Tuning
+[28] ICLR 2023 -> icml 2023 | sim 0.85 | shared authors 3 (ICLR lists 4, other lists 4) | rule text
+   A: Unscented Autoencoder
+   B: Unscented Autoencoder
+[29] ICLR 2023 -> acl 2023 | sim 1.00 | shared authors 4 (ICLR lists 4, other lists 4) | rule text
+   A: Analyzing Transformers in Embedding Space
+   B: Analyzing Transformers in Embedding Space
+[30] ICLR 2023 -> aistats 2024 | sim 0.56 | shared authors 4 (ICLR lists 4, other lists 4) | rule text
+   A: QuAFL: Federated Averaging Made Asynchronous and Communication-Efficient
+   B: Communication-Efficient Federated Learning With Data and Client Heterogeneity
+[31] ICLR 2023 -> icml 2023 | sim 0.98 | shared authors 6 (ICLR lists 6, other lists 6) | rule text
+   A: Few-bit Backward: Quantized Gradients of Activation Functions for Memory Footprint Reduction
+   B: Few-bit Backward: Quantized Gradients of Activation Functions for Memory Footprint Reduction
+[32] ICLR 2023 -> iccv 2023 | sim 0.83 | shared authors 7 (ICLR lists 7, other lists 7) | rule text
+   A: PADDLES: Phase-Amplitude Spectrum Disentangled Early Stopping for Learning with Noisy Labels
+   B: PADDLES: Phase-Amplitude Spectrum Disentangled Early Stopping for Learning with Noisy Labels
+[33] ICLR 2023 -> nips 2023 | sim 0.61 | shared authors 8 (ICLR lists 8, other lists 8) | rule text
+   A: Energy Transformer
+   B: Energy Transformer
+[34] ICLR 2023 -> nips 2023 | sim 0.76 | shared authors 3 (ICLR lists 3, other lists 4) | rule text
+   A: Multi-Prompt Alignment for Multi-source Unsupervised Domain Adaptation
+   B: Multi-Prompt Alignment for Multi-Source Unsupervised Domain Adaptation
+[35] ICLR 2023 -> icml 2023 | sim 0.56 | shared authors 5 (ICLR lists 5, other lists 5) | rule text
+   A: Continual Vision-Language Representaion Learning with Off-Diagonal Information
+   B: Continual Vision-Language Representation Learning with Off-Diagonal Information
+[36] ICLR 2023 -> iccv 2023 | sim 0.99 | shared authors 6 (ICLR lists 6, other lists 6) | rule text
+   A: Bootstrap Motion Forecasting With Self-Consistent Constraints
+   B: Bootstrap Motion Forecasting With Self-Consistent Constraints
+[37] ICLR 2023 -> icml 2023 | sim 0.98 | shared authors 6 (ICLR lists 6, other lists 6) | rule text
+   A: Entity Divider with Language Grounding in Multi-Agent Reinforcement Learning
+   B: Entity Divider with Language Grounding in Multi-Agent Reinforcement Learning
+[38] ICLR 2023 -> icml 2023 | sim 0.96 | shared authors 7 (ICLR lists 7, other lists 7) | rule text
+   A: ACAT: Adversarial Counterfactual Attention for Classification and Detection in Medical Imaging
+   B: ACAT: Adversarial Counterfactual Attention for Classification and Detection in Medical Imaging
+[39] ICLR 2023 -> icml 2023 | sim 1.00 | shared authors 2 (ICLR lists 2, other lists 2) | rule text
+   A: Expected Gradients of Maxout Networks and Consequences to Parameter Initialization
+   B: Expected Gradients of Maxout Networks and Consequences to Parameter Initialization
+[40] ICLR 2023 -> kdd 2023 | sim 0.54 | shared authors 7 (ICLR lists 9, other lists 9) | rule title
+   A: GENERALIZED MATRIX LOCAL LOW RANK REPRESENTATION BY RANDOM PROJECTION AND SUBMATRIX PROPAGATION
+   B: Generalized Matrix Local Low Rank Representation by Random Projection and Submatrix Propagation
+[41] ICLR 2024 -> icml 2024 | sim 0.92 | shared authors 3 (ICLR lists 3, other lists 3) | rule text
+   A: Algorithmic Stability Unleashed: Generalization Bounds with Unbounded Losses
+   B: Algorithmic Stability Unleashed: Generalization Bounds with Unbounded Losses
+[42] ICLR 2024 -> aaai 2025 | sim 0.98 | shared authors 6 (ICLR lists 6, other lists 6) | rule text
+   A: Through the Dual-Prism: A Spectral Perspective on Graph Data Augmentation for Graph Classification
+   B: Through the Dual-Prism: A Spectral Perspective on Graph Data Augmentation for Graph Classifications
+[43] ICLR 2024 -> iclr 2025 | sim 0.71 | shared authors 2 (ICLR lists 2, other lists 2) | rule text
+   A: In Defence Of Wasserstein
+   B: Do WGANs succeed because they minimize the Wasserstein Distance? Lessons from Discrete Generators
+[44] ICLR 2024 -> naacl 2024 | sim 0.93 | shared authors 4 (ICLR lists 4, other lists 4) | rule text
+   A: SimSCOOD: Systematic Analysis of Out-of-Distribution Generalization in Fine-tuned Source Code Models
+   B: SimSCOOD: Systematic Analysis of Out-of-Distribution Generalization in Fine-tuned Source Code Models
+[45] ICLR 2024 -> aaai 2025 | sim 0.95 | shared authors 2 (ICLR lists 2, other lists 2) | rule text
+   A: Bi-Level Optimization for Pseudo-Labeling Based Semi-Supervised Learning
+   B: Bi-Level Optimization for Semi-Supervised Learning with Pseudo-Labeling
+[46] ICLR 2024 -> icml 2024 | sim 0.93 | shared authors 3 (ICLR lists 3, other lists 3) | rule text
+   A: Observer Uncertainty of Learning in Games from a Covariance Perspective
+   B: Prediction Accuracy of Learning in Games : Follow-the-Regularized-Leader meets Heisenberg
+[47] ICLR 2024 -> eccv 2024 | sim 0.79 | shared authors 4 (ICLR lists 5, other lists 6) | rule text
+   A: High-Order Tensor Recovery with A Tensor $U_1$ Norm
+   B: Handling The Non-Smooth Challenge in Tensor SVD: A Multi-Objective Tensor Recovery Framework
+[48] ICLR 2024 -> emnlp 2024 | sim 0.91 | shared authors 9 (ICLR lists 9, other lists 9) | rule text
+   A: FLIRT: Feedback Loop In-context Red Teaming
+   B: FLIRT: Feedback Loop In-context Red Teaming
+[49] ICLR 2024 -> nips 2024 | sim 0.68 | shared authors 4 (ICLR lists 4, other lists 4) | rule text
+   A: What Does Stable Diffusion Know about the 3D Scene?
+   B: A General Protocol to Probe Large Vision Models for 3D Physical Understanding
+[50] ICLR 2024 -> eccv 2024 | sim 1.00 | shared authors 2 (ICLR lists 3, other lists 3) | rule text
+   A: Exploring Active Learning in Meta-Learning: Enhancing Context Set Labeling
+   B: Exploring Active Learning in Meta-Learning: Enhancing Context Set Labeling
+[51] ICLR 2024 -> kdd 2024 | sim 0.75 | shared authors 7 (ICLR lists 7, other lists 7) | rule text
+   A: URRL-IMVC: Unified and Robust Representation Learning for Incomplete Multi-View Clustering
+   B: URRL-IMVC: Unified and Robust Representation Learning for Incomplete Multi-View Clustering
+[52] ICLR 2024 -> www 2025 | sim 0.56 | shared authors 6 (ICLR lists 7, other lists 6) | rule text
+   A: Feasible Algorithmic Recourse Without Explicit Structure Prior
+   B: Learning Feasible Causal Algorithmic Recourse: A Prior Structural Knowledge Free Approach
+[53] ICLR 2024 -> colm 2024 | sim 0.68 | shared authors 5 (ICLR lists 5, other lists 6) | rule text
+   A: Guiding Language Models Reasoning with Planning Tokens
+   B: Guiding Language Model Reasoning with Planning Tokens
+[54] ICLR 2024 -> nips 2024 | sim 0.79 | shared authors 11 (ICLR lists 12, other lists 13) | rule text
+   A: Put on your detective hat: What’s wrong in this video?
+   B: CaptainCook4D: A Dataset for Understanding Errors in Procedural Activities
+[55] ICLR 2024 -> iclr 2025 | sim 0.76 | shared authors 9 (ICLR lists 9, other lists 9) | rule text
+   A: Analytic DAG Constraints for Differentiable DAG Learning
+   B: Analytic DAG Constraints for Differentiable DAG Learning
+[56] ICLR 2024 -> icml 2024 | sim 0.85 | shared authors 6 (ICLR lists 6, other lists 6) | rule text
+   A: Effective Offline Environment Reconstruction when the Dataset is Collected from Diversified Behavior Policies
+   B: Policy-conditioned Environment Models are More Generalizable
+[57] ICLR 2024 -> aistats 2025 | sim 0.69 | shared authors 3 (ICLR lists 3, other lists 3) | rule text
+   A: Distributional off-policy evaluation with Bellman residual minimization
+   B: Distributional Off-policy Evaluation with Bellman Residual Minimization
+[58] ICLR 2024 -> colm 2024 | sim 0.55 | shared authors 6 (ICLR lists 7, other lists 6) | rule text
+   A: Factual and Personalized Recommendation Language Modeling with Reinforcement Learning
+   B: Factual and Tailored Recommendation Endorsements using Language Models and Reinforcement Learning
+[59] ICLR 2024 -> iclr 2025 | sim 0.70 | shared authors 7 (ICLR lists 7, other lists 7) | rule text
+   A: Last-Iterate Convergence Properties of Regret-Matching Algorithms in Games
+   B: Last-Iterate Convergence Properties of Regret-Matching Algorithms in Games
+[60] ICLR 2024 -> cvpr 2024 | sim 0.93 | shared authors 2 (ICLR lists 2, other lists 2) | rule text
+   A: Connection Strength-Based Optimization for Multi-Task Learning
+   B: Quantifying Task Priority for Multi-Task Optimization
+[61] ICLR 2024 -> icml 2024 | sim 0.77 | shared authors 8 (ICLR lists 8, other lists 8) | rule text
+   A: Encoding Speaker-Specific Latent Speech Feature for Speech Synthesis
+   B: ELF: Encoding Speaker-Specific Latent Speech Feature for Speech Synthesis
+[62] ICLR 2024 -> aaai 2025 | sim 0.81 | shared authors 2 (ICLR lists 3, other lists 4) | rule text
+   A: Optimum Shifting to Stabilize Training and Improve Generalization of Deep Neural Networks
+   B: Improving Generalization of Deep Neural Networks by Optimum Shifting
+[63] ICLR 2024 -> ijcai 2024 | sim 0.86 | shared authors 5 (ICLR lists 5, other lists 5) | rule text
+   A: Rethinking the Effectiveness of Graph Classification Datasets in Benchmarks for Assessing GNNs
+   B: Rethinking the Effectiveness of Graph Classification Datasets in Benchmarks for Assessing GNNs
+[64] ICLR 2024 -> iclr 2025 | sim 0.86 | shared authors 8 (ICLR lists 8, other lists 8) | rule text
+   A: T-Stitch: Accelerating Sampling in Pre-Trained Diffusion Models with Trajectory Stitching
+   B: T-Stitch: Accelerating Sampling in Pre-Trained Diffusion Models with Trajectory Stitching
+[65] ICLR 2024 -> icml 2024 | sim 1.00 | shared authors 6 (ICLR lists 6, other lists 6) | rule text
+   A: GeoMFormer: A General Architecture for Geometric Molecular Representation Learning
+   B: GeoMFormer: A General Architecture for Geometric Molecular Representation Learning
+[66] ICLR 2024 -> colm 2024 | sim 0.97 | shared authors 7 (ICLR lists 7, other lists 7) | rule text
+   A: Efficient Long Sequence Modeling via State Space Augmented Transformer
+   B: Efficient Hybrid Long Sequence Modeling with State Space Augmented Transformers
+[67] ICLR 2024 -> icml 2024 | sim 0.61 | shared authors 4 (ICLR lists 4, other lists 4) | rule text
+   A: Enhancing Sample Efficiency in Black-box Combinatorial Optimization via Symmetric Replay Training
+   B: Symmetric Replay Training: Enhancing Sample Efficiency in Deep Reinforcement Learning for Combinatorial Optimization
+[68] ICLR 2025 -> icml 2025 | sim 0.61 | shared authors 6 (ICLR lists 6, other lists 6) | rule text
+   A: Balancing Efficiency and Expressiveness: Subgraph GNNs with Walk-Based Centrality
+   B: Balancing Efficiency and Expressiveness: Subgraph GNNs with Walk-Based Centrality
+[69] ICLR 2025 -> icml 2026 | sim 0.76 | shared authors 5 (ICLR lists 5, other lists 7) | rule text
+   A: Interpretable Neural ODEs for Gene Regulatory Network Discovery under Perturbations
+   B: Interpretable Neural ODEs for Gene Regulatory Network Discovery under Perturbations
+[70] ICLR 2025 -> cvpr 2025 | sim 0.68 | shared authors 13 (ICLR lists 13, other lists 13) | rule text
+   A: Kinda-45M: A Large-scale Video Dataset Improving Consistency between Fine-grained Conditions and Video Content
+   B: Koala-36M: A Large-scale Video Dataset Improving Consistency between Fine-grained Conditions and Video Content
+[71] ICLR 2025 -> cvpr 2025 | sim 0.84 | shared authors 3 (ICLR lists 3, other lists 4) | rule text
+   A: GFNet: Homography Estimation via Grid Flow Regression
+   B: Adapting Dense Matching for Homography Estimation with Grid-based Acceleration
+[72] ICLR 2025 -> icml 2025 | sim 0.67 | shared authors 7 (ICLR lists 7, other lists 7) | rule text
+   A: Stochastic Flow Matching for Resolving Small-Scale Physics
+   B: Adaptive Flow Matching for Resolving Small-Scale Physics
+[73] ICLR 2025 -> icml 2025 | sim 0.81 | shared authors 5 (ICLR lists 5, other lists 5) | rule text
+   A: A Variational Approach for Generative Speech Language Modeling
+   B: A Variational Framework for Improving Naturalness in Generative Spoken Language Models
+[74] ICLR 2025 -> acl 2025 | sim 0.75 | shared authors 4 (ICLR lists 4, other lists 4) | rule text
+   A: FactBench: A Dynamic Benchmark for In-the-Wild Language Model Factuality Evaluation
+   B: FactBench: A Dynamic Benchmark for In-the-Wild Language Model Factuality Evaluation
+[75] ICLR 2025 -> icml 2025 | sim 0.77 | shared authors 6 (ICLR lists 7, other lists 9) | rule text
+   A: From GaLore to WeLore: How Low-Rank Weights Non-uniformly Emerge from Low-Rank Gradients
+   B: From Low Rank Gradient Subspace Stabilization to Low-Rank Weights: Observations, Theories, and Applications
+[76] ICLR 2025 -> nips 2025 | sim 0.75 | shared authors 7 (ICLR lists 7, other lists 7) | rule text
+   A: Simplicity Prevails: Rethinking Negative Preference Optimization for LLM Unlearning
+   B: Simplicity Prevails: Rethinking Negative Preference Optimization for LLM Unlearning
+[77] ICLR 2025 -> icml 2025 | sim 0.99 | shared authors 5 (ICLR lists 5, other lists 5) | rule text
+   A: CursorCore: Assist Programming through Aligning Anything
+   B: CursorCore: Assist Programming through Aligning Anything
+[78] ICLR 2025 -> icml 2025 | sim 0.73 | shared authors 7 (ICLR lists 7, other lists 7) | rule text
+   A: MissScore: High-Order Score Estimation in the Presence of Missing Data
+   B: MissScore: High-Order Score Estimation in the Presence of Missing Data
+[79] ICLR 2025 -> icml 2025 | sim 0.85 | shared authors 5 (ICLR lists 5, other lists 5) | rule text
+   A: Bi-Share LoRA: Enhancing the Parameter Efficiency of LoRA with Intra-Layer and Inter-Layer Sharing
+   B: BSLoRA: Enhancing the Parameter Efficiency of LoRA with Intra-Layer and Inter-Layer Sharing
+[80] ICLR 2025 -> cvpr 2025 | sim 0.99 | shared authors 11 (ICLR lists 11, other lists 11) | rule text
+   A: Q-Bench-Video: Benchmarking the Video Quality Understanding of LMMs
+   B: Q-Bench-Video: Benchmark the Video Quality Understanding of LMMs
+[81] ICLR 2025 -> cvpr 2025 | sim 1.00 | shared authors 10 (ICLR lists 10, other lists 10) | rule text
+   A: HiRes-LLaVA: Restoring Fragmentation Input in High-Resolution Large Vision-Language Models
+   B: HiRes-LLaVA: Restoring Fragmentation Input in High-Resolution Large Vision-Language Models
+[82] ICLR 2025 -> cvpr 2025 | sim 1.00 | shared authors 4 (ICLR lists 4, other lists 4) | rule text
+   A: VideoGuide: Improving Video Diffusion Models without Training Through a Teacher's Guide
+   B: VideoGuide: Improving Video Diffusion Models without Training Through a Teacher's Guide
+[83] ICLR 2025 -> acl 2025 | sim 0.75 | shared authors 3 (ICLR lists 3, other lists 3) | rule text
+   A: Decoding Reading Goals from Eye Movements
+   B: Decoding Reading Goals from Eye Movements
+[84] ICLR 2025 -> acl 2025 | sim 0.64 | shared authors 6 (ICLR lists 6, other lists 6) | rule text
+   A: GAMEBOT: Gaming Arena for Model Evaluation - Battle of Tactics
+   B: GAMEBoT: Transparent Assessment of LLM Reasoning in Games
+[85] ICLR 2025 -> icml 2025 | sim 0.95 | shared authors 7 (ICLR lists 7, other lists 7) | rule text
+   A: Addressing Misspecification in Simulation-based Inference through Data-driven Calibration
+   B: Addressing Misspecification in Simulation-based Inference through Data-driven Calibration
+[86] ICLR 2025 -> colm 2025 | sim 0.78 | shared authors 12 (ICLR lists 12, other lists 12) | rule text
+   A: HAICOSYSTEM: An Ecosystem for Sandboxing Safety Risks in Human-AI Interactions
+   B: HAICOSYSTEM: An Ecosystem for Sandboxing Safety Risks in Interactive AI Agents
+[87] ICLR 2025 -> icml 2025 | sim 0.95 | shared authors 3 (ICLR lists 3, other lists 3) | rule text
+   A: DRAG: Data Reconstruction Attack using Guided Diffusion
+   B: DRAG: Data Reconstruction Attack using Guided Diffusion
+[88] ICLR 2025 -> colm 2025 | sim 0.80 | shared authors 13 (ICLR lists 13, other lists 13) | rule text
+   A: MoA: Mixture of Sparse Attention for Automatic Large Language Model Compression
+   B: Mixture of Attention Spans: Optimizing LLM Inference Efficiency with Heterogeneous Sliding-Window Lengths
+[89] ICLR 2025 -> icml 2025 | sim 0.87 | shared authors 2 (ICLR lists 2, other lists 2) | rule text
+   A: Measuring Diversity: Axioms and Challenges
+   B: Measuring Diversity: Axioms and Challenges
+[90] ICLR 2025 -> nips 2025 | sim 0.99 | shared authors 5 (ICLR lists 5, other lists 5) | rule text
+   A: On the Coexistence and Ensembling of Watermarks
+   B: On the Coexistence and Ensembling of Watermarks
+[91] ICLR 2025 -> iccv 2025 | sim 0.64 | shared authors 7 (ICLR lists 8, other lists 8) | rule text
+   A: Long-LRM: Long-sequence Large Reconstruction Model for Wide-coverage Gaussian Splats
+   B: Long-LRM: Long-sequence Large Reconstruction Model for Wide-coverage Gaussian Splats
+[92] ICLR 2025 -> nips 2025 | sim 0.63 | shared authors 3 (ICLR lists 3, other lists 3) | rule text
+   A: On Characterizing and Mitigating Imbalances in Multi-Instance Partial Label Learning
+   B: Imbalances in Neurosymbolic Learning: Characterization and Mitigating Strategies
+[93] ICLR 2025 -> icml 2025 | sim 0.69 | shared authors 4 (ICLR lists 4, other lists 4) | rule text
+   A: The Price of Freedom: Exploring Tradeoffs in Equivariant Tensor Products with Spherical Signals
+   B: The Price of Freedom: Exploring Expressivity and Runtime Tradeoffs in Equivariant Tensor Products
+[94] ICLR 2025 -> acl 2025 | sim 0.89 | shared authors 9 (ICLR lists 9, other lists 9) | rule text
+   A: SongComposer: A Large Language Model for Lyric and Melody Composition in Song Generation
+   B: SongComposer: A Large Language Model for Lyric and Melody Generation in Song Composition
+[95] ICLR 2025 -> icml 2025 | sim 0.78 | shared authors 6 (ICLR lists 7, other lists 7) | rule text
+   A: Q* Agent: Optimizing Language Agents with Q-Guided Exploration
+   B: QLASS: Boosting Language Agent Inference via Q-Guided Stepwise Search
+[96] ICLR 2025 -> icml 2025 | sim 1.00 | shared authors 2 (ICLR lists 2, other lists 2) | rule text
+   A: CELL-Diff: Unified Diffusion Modeling for Protein Sequences and Microscopy Images
+   B: Bridging Protein Sequences and Microscopy Images with Unified Diffusion Models
+[97] ICLR 2025 -> aistats 2025 | sim 0.96 | shared authors 2 (ICLR lists 2, other lists 2) | rule text
+   A: A graph-based global optimization framework for problems with nonconvex norm constraints and penalty functions
+   B: A graphical global optimization framework for parameter estimation of statistical models with nonconvex regularization functions
+[98] ICLR 2025 -> acl 2025 | sim 0.95 | shared authors 7 (ICLR lists 7, other lists 7) | rule text
+   A: TuBA: Cross-Lingual Transferability of Backdoor Attacks in LLMs with Instruction Tuning
+   B: TUBA: Cross-Lingual Transferability of Backdoor Attacks in LLMs with Instruction Tuning
+[99] ICLR 2025 -> acl 2025 | sim 1.00 | shared authors 7 (ICLR lists 7, other lists 7) | rule text
+   A: Towards Efficient LLM Grounding for Embodied Multi-Agent Collaboration
+   B: Towards Efficient LLM Grounding for Embodied Multi-Agent Collaboration
+[100] ICLR 2025 -> iccv 2025 | sim 0.72 | shared authors 4 (ICLR lists 5, other lists 5) | rule text
+   A: Trust but Verify: Programmatic VLM Evaluation in the Wild
+   B: Trust but Verify: Programmatic VLM Evaluation in the Wild
+===== NEAR 0.45-0.55, shared author, not matched: sample 60 of 445
+[1] ICLR 2021 -> nips 2022 | sim 0.55 | shared authors 2 (ICLR lists 3, other lists 3) | rule text
+   A: A Unifying Perspective on Neighbor Embeddings along the Attraction-Repulsion Spectrum
+   B: Attraction-Repulsion Spectrum in Neighbor Embeddings
+[2] ICLR 2021 -> ijcai 2021 | sim 0.53 | shared authors 3 (ICLR lists 3, other lists 3) | rule text
+   A: Fast 3D Acoustic Scattering via Discrete Laplacian Based Implicit Function Encoders
+   B: Point-based Acoustic Scattering for Interactive Sound Propagation via Surface Encoding
+[3] ICLR 2021 -> icml 2021 | sim 0.55 | shared authors 6 (ICLR lists 6, other lists 6) | rule text
+   A: Function Contrastive Learning of Transferable Representations
+   B: Function Contrastive Learning of Transferable Meta-Representations
+[4] ICLR 2021 -> icml 2021 | sim 0.47 | shared authors 8 (ICLR lists 8, other lists 8) | rule text
+   A: Class2Simi: A New Perspective on Learning with Label Noise
+   B: Class2Simi: A Noise Reduction Perspective on Learning with Noisy Labels
+[5] ICLR 2021 -> nips 2021 | sim 0.49 | shared authors 2 (ICLR lists 3, other lists 3) | rule text
+   A: Gradient Descent Ascent for Min-Max Problems on Riemannian Manifolds
+   B: Efficient Mirror Descent Ascent Methods for Nonsmooth Minimax Problems
+[6] ICLR 2021 -> iccv 2021 | sim 0.52 | shared authors 4 (ICLR lists 4, other lists 4) | rule text
+   A: Deep Single Image Manipulation
+   B: Image Shape Manipulation From a Single Augmented Training Sample
+[7] ICLR 2021 -> icml 2021 | sim 0.49 | shared authors 6 (ICLR lists 6, other lists 7) | rule text
+   A: Continual Memory: Can We Reason After Long-Term Memorization?
+   B: Learning to Rehearse in Long Sequence Memorization
+[8] ICLR 2022 -> cvpr 2023 | sim 0.55 | shared authors 5 (ICLR lists 6, other lists 6) | rule text
+   A: Meta Learning with Minimax Regularization
+   B: Improving Generalization of Meta-Learning With Inverted Regularization at Inner-Level
+[9] ICLR 2022 -> nips 2022 | sim 0.50 | shared authors 2 (ICLR lists 3, other lists 3) | rule text
+   A: Coordinated Attacks Against Federated Learning: A Multi-Agent Reinforcement Learning Approach
+   B: Learning to Attack Federated Learning: A Model-based Reinforcement Learning Attack Framework
+[10] ICLR 2022 -> nips 2022 | sim 0.48 | shared authors 4 (ICLR lists 4, other lists 4) | rule text
+   A: Coherent and Consistent Relational Transfer Learning with Autoencoders
+   B: Formalizing Consistency and Coherence of Representation Learning
+[11] ICLR 2022 -> ijcai 2022 | sim 0.54 | shared authors 2 (ICLR lists 3, other lists 3) | rule text
+   A: Joint Self-Supervised Learning for Vision-based Reinforcement Learning
+   B: Self-Predictive Dynamics for Generalization of Vision-based Reinforcement Learning
+[12] ICLR 2022 -> icml 2022 | sim 0.46 | shared authors 4 (ICLR lists 4, other lists 4) | rule text
+   A: Unsupervised Visual Program Induction with Function Modularization
+   B: Parametric Visual Program Induction with Function Modularization
+[13] ICLR 2023 -> kdd 2024 | sim 0.49 | shared authors 5 (ICLR lists 6, other lists 6) | rule text
+   A: Gandalf : Data Augmentation is all you need for Extreme Classification
+   B: Gandalf: Learning Label-label Correlations in Extreme Multi-label Classification via Label Features
+[14] ICLR 2023 -> icml 2023 | sim 0.45 | shared authors 4 (ICLR lists 5, other lists 4) | rule text
+   A: Solving Continual Learning via Problem Decomposition
+   B: Learnability and Algorithm for Continual Learning
+[15] ICLR 2023 -> aistats 2024 | sim 0.47 | shared authors 1 (ICLR lists 2, other lists 2) | rule text
+   A: The Vendi Score: A Diversity Evaluation Metric for Machine Learning
+   B: Cousins Of The Vendi Score: A Family Of Similarity-Based Diversity Metrics For Science And Machine Learning
+[16] ICLR 2023 -> ijcai 2023 | sim 0.48 | shared authors 7 (ICLR lists 8, other lists 10) | rule text
+   A: Plansformer: Generating Multi-Domain Symbolic Plans using Transformers
+   B: Plansformer Tool: Demonstrating Generation of Symbolic Plans Using Transformers
+[17] ICLR 2023 -> nips 2023 | sim 0.54 | shared authors 5 (ICLR lists 5, other lists 5) | rule text
+   A: Model-free Reinforcement Learning that Transfers Using Random Reward Features
+   B: Self-Supervised Reinforcement Learning that Transfers using Random Features
+[18] ICLR 2023 -> icml 2023 | sim 0.52 | shared authors 7 (ICLR lists 7, other lists 7) | rule text
+   A: Neural Constraint Inference: Inferring Energy Constraints in Interacting Systems
+   B: Inferring Relational Potentials in Interacting Systems
+[19] ICLR 2023 -> emnlp 2023 | sim 0.54 | shared authors 5 (ICLR lists 5, other lists 6) | rule text
+   A: Speculative Decoding: Lossless Speedup of Autoregressive Translation
+   B: Speculative Decoding: Exploiting Speculative Execution for Accelerating Seq2seq Generation
+[20] ICLR 2023 -> ijcai 2024 | sim 0.48 | shared authors 3 (ICLR lists 5, other lists 6) | rule text
+   A: Towards Efficient Posterior Sampling in Deep Neural Networks via Symmetry Removal
+   B: Towards Efficient MCMC Sampling in Bayesian Neural Networks by Exploiting Symmetry (Extended Abstract)
+[21] ICLR 2023 -> aaai 2025 | sim 0.51 | shared authors 3 (ICLR lists 5, other lists 6) | rule text
+   A: HyperMAML: Few-Shot Adaptation of Deep Models with Hypernetworks
+   B: Hypernetwork Approach to Bayesian MAML (Student Abstract)
+[22] ICLR 2023 -> icml 2023 | sim 0.47 | shared authors 4 (ICLR lists 4, other lists 4) | rule text
+   A: On the optimal precision of GANs
+   B: Unveiling the Latent Space Geometry of Push-Forward Generative Models
+[23] ICLR 2024 -> nips 2025 | sim 0.51 | shared authors 4 (ICLR lists 8, other lists 9) | rule text
+   A: Solving (partial) unbalanced optimal transport via transform coefficients and beyond
+   B: Solving Discrete (Semi) Unbalanced Optimal Transport with Equivalent Transformation Mechanism and KKT-Multiplier Regularization
+[24] ICLR 2024 -> nips 2024 | sim 0.53 | shared authors 5 (ICLR lists 5, other lists 5) | rule text
+   A: Class-Conditional Conformal Prediction for Imbalanced Data via Top-$k$ Classes
+   B: Conformal Prediction for Class-wise Coverage via Augmented Label Rank Calibration
+[25] ICLR 2024 -> emnlp 2024 | sim 0.45 | shared authors 3 (ICLR lists 3, other lists 3) | rule text
+   A: Advancing Test-Time Adaptation for Acoustic Foundation Models in Open-World Shifts
+   B: Advancing Test-Time Adaptation in Wild Acoustic Test Settings
+[26] ICLR 2024 -> icml 2024 | sim 0.52 | shared authors 8 (ICLR lists 8, other lists 8) | rule text
+   A: The Role of Forgetting in Fine-Tuning Reinforcement Learning Models
+   B: Fine-tuning Reinforcement Learning Models is Secretly a Forgetting Mitigation Problem
+[27] ICLR 2024 -> kdd 2024 | sim 0.51 | shared authors 6 (ICLR lists 7, other lists 6) | rule text
+   A: Gandalf: Learning label correlations in Extreme Multi-label Classification via Label Features
+   B: Gandalf: Learning Label-label Correlations in Extreme Multi-label Classification via Label Features
+[28] ICLR 2024 -> icml 2024 | sim 0.50 | shared authors 12 (ICLR lists 12, other lists 13) | rule text
+   A: Learn to Achieve Out-of-the-Box Imitation Ability from Only One Demonstration
+   B: Deep Demonstration Tracing: Learning Generalizable Imitator Policy for Runtime Imitation from a Single Demonstration
+[29] ICLR 2024 -> icml 2024 | sim 0.54 | shared authors 10 (ICLR lists 10, other lists 11) | rule text
+   A: Improving Neural Program Induction by Reflecting on Failures
+   B: Improving Neural Logic Machines via Failure Reflection
+[30] ICLR 2024 -> naacl 2024 | sim 0.50 | shared authors 5 (ICLR lists 5, other lists 5) | rule text
+   A: Automatic Hallucination Assessment for Aligned Large Language Models via Transferable Adversarial Attacks
+   B: ReEval: Automatic Hallucination Evaluation for Retrieval-Augmented Large Language Models via Transferable Adversarial Attacks
+[31] ICLR 2024 -> nips 2024 | sim 0.52 | shared authors 3 (ICLR lists 3, other lists 3) | rule text
+   A: Learning the Latent Noisy Data Generative Process for Label-Noise Learning
+   B: Learning the Latent Causal Structure for Modeling Label Noise
+[32] ICLR 2024 -> nips 2025 | sim 0.46 | shared authors 7 (ICLR lists 8, other lists 7) | rule text
+   A: GOODFIT: A Deep Learning Optimizer Fine Tuned for Fine Tuning
+   B: PROFIT: A Specialized Optimizer for Deep Fine Tuning
+[33] ICLR 2024 -> corl 2024 | sim 0.47 | shared authors 7 (ICLR lists 7, other lists 9) | rule text
+   A: Foundation Reinforcement Learning: towards Embodied Generalist Agents with Foundation Prior Assistance
+   B: Reinforcement Learning with Foundation Priors: Let Embodied Agent Efficiently Learn on Its Own
+[34] ICLR 2024 -> cvpr 2024 | sim 0.53 | shared authors 4 (ICLR lists 5, other lists 5) | rule text
+   A: EditHOI: A framework for HOI image editing with self-generated skeleton guidance
+   B: Person in Place: Generating Associative Skeleton-Guidance Maps for Human-Object Interaction Image Editing
+[35] ICLR 2024 -> nips 2024 | sim 0.55 | shared authors 4 (ICLR lists 7, other lists 6) | rule text
+   A: PowerGPT: Foundation Model for Power Systems
+   B: PowerPM: Foundation Model for Power Systems
+[36] ICLR 2024 -> nips 2024 | sim 0.53 | shared authors 4 (ICLR lists 4, other lists 4) | rule text
+   A: RF-POLICY: Rectified Flows are Adaptive Decision Makers
+   B: AdaFlow: Imitation Learning with Variance-Adaptive Flow-Based Policies
+[37] ICLR 2024 -> icml 2024 | sim 0.46 | shared authors 2 (ICLR lists 2, other lists 2) | rule text
+   A: Privacy at Interpolation: Precise Analysis for Random and NTK Features
+   B: How Spurious Features are Memorized: Precise Analysis for Random and NTK Features
+[38] ICLR 2025 -> nips 2025 | sim 0.46 | shared authors 3 (ICLR lists 3, other lists 3) | rule text
+   A: Eliciting Black-Box Representations from LLMs through Self-Queries
+   B: Predicting the Performance of Black-box Language Models with Follow-up Queries
+[39] ICLR 2025 -> nips 2025 | sim 0.46 | shared authors 3 (ICLR lists 3, other lists 3) | rule text
+   A: Low-Switching Primal-Dual Algorithms for Safe Reinforcement Learning
+   B: Near-Optimal Sample Complexity for Online Constrained MDPs
+[40] ICLR 2025 -> iclr 2026 | sim 0.49 | shared authors 3 (ICLR lists 3, other lists 3) | rule text
+   A: Multi-Neuron Unleashes Expressivity of ReLU Networks Under Convex Relaxation
+   B: Expressiveness of Multi-Neuron Convex Relaxations in Neural Network Certification
+[41] ICLR 2025 -> nips 2025 | sim 0.54 | shared authors 2 (ICLR lists 6, other lists 4) | rule text
+   A: Sampling Process Brings Additional Bias for Debiased Recommendation
+   B: Unveiling Extraneous Sampling Bias with Data Missing-Not-At-Random
+[42] ICLR 2025 -> nips 2025 | sim 0.45 | shared authors 4 (ICLR lists 5, other lists 5) | rule text
+   A: Successor Representations Enable Emergent Compositional Instruction Following
+   B: Temporal Representation Alignment: Successor Features Enable Emergent Compositionality in Robot Instruction Following
+[43] ICLR 2025 -> acl 2025 | sim 0.46 | shared authors 4 (ICLR lists 4, other lists 4) | rule text
+   A: Complete multi-modal metric learning for multi-modal sarcasm detection
+   B: Incongruity-aware Tension Field Network for Multi-modal Sarcasm Detection
+[44] ICLR 2025 -> cvpr 2025 | sim 0.52 | shared authors 5 (ICLR lists 5, other lists 8) | rule text
+   A: Lightweight Quad Bayer HybridEVS Demosaicing via State Space Augmented Cross-Attention
+   B: Binarized Mamba-Transformer for Lightweight Quad Bayer HybridEVS Demosaicing
+[45] ICLR 2025 -> icml 2025 | sim 0.50 | shared authors 7 (ICLR lists 7, other lists 8) | rule text
+   A: Evolving Alignment via Asymmetric Self-Play
+   B: Reward-Guided Prompt Evolving in Reinforcement Learning for LLMs
+[46] ICLR 2025 -> colm 2025 | sim 0.47 | shared authors 6 (ICLR lists 8, other lists 10) | rule text
+   A: SlowFast-LLaVA: A strong training-free baseline for video large language models
+   B: SlowFast-LLaVA-1.5: A Family of Token-Efficient Video Large Language Models for Long-Form Video Understanding
+[47] ICLR 2025 -> acl 2025 | sim 0.54 | shared authors 4 (ICLR lists 5, other lists 5) | rule text
+   A: Multilingual Arbitrage: Optimizing Data Pools to Accelerate Multilingual Progress
+   B: Multilingual Arbitration: Optimizing Data Pools to Accelerate Multilingual Progress
+[48] ICLR 2025 -> icml 2025 | sim 0.54 | shared authors 5 (ICLR lists 5, other lists 5) | rule text
+   A: Meta-Black-Box-Optimization through Offline Q-function Learning with Mamba Architecture
+   B: Meta-Black-Box-Optimization through Offline Q-function Learning
+[49] ICLR 2025 -> icml 2025 | sim 0.51 | shared authors 3 (ICLR lists 3, other lists 3) | rule text
+   A: In-Context Neural PDE: Learning to Adapt a Neural Solver to Different Physics
+   B: DISCO: learning to DISCover an evolution Operator for multi-physics-agnostic prediction
+[50] ICLR 2025 -> icml 2025 | sim 0.48 | shared authors 5 (ICLR lists 5, other lists 5) | rule text
+   A: Learngene Tells You How to Customize: Task-Aware Parameter Prediction at Flexible Scales
+   B: Learngene Tells You How to Customize: Task-Aware Parameter Initialization at Flexible Scales
+[51] ICLR 2025 -> iclr 2026 | sim 0.51 | shared authors 3 (ICLR lists 4, other lists 4) | rule text
+   A: Provable Convergence of Single-Timescale Neural Actor-Critic in Continuous Spaces
+   B: Finite-Time Analysis of Actor-Critic Methods with Deep Neural Network Approximation
+[52] ICLR 2025 -> iclr 2026 | sim 0.45 | shared authors 3 (ICLR lists 3, other lists 3) | rule text
+   A: In-N-Out: Robustness to In-Domain Noise and Out-of-Domain Generalization
+   B: Noise-Aware Generalization: Robustness to In-Domain Noise and Out-of-Domain Generalization
+[53] ICLR 2025 -> icml 2026 | sim 0.48 | shared authors 3 (ICLR lists 3, other lists 4) | rule text
+   A: Regularized Distribution Matching Distillation for One-step Unpaired Image-to-Image Translation
+   B: One-step Optimal Transport via Regularized Distribution Matching Distillation
+[54] ICLR 2025 -> acl 2025 | sim 0.52 | shared authors 5 (ICLR lists 5, other lists 5) | rule text
+   A: Length-Induced Embedding Collapse in Transformer-based Models
+   B: Length-Induced Embedding Collapse in PLM-based Models
+[55] ICLR 2025 -> icml 2025 | sim 0.54 | shared authors 8 (ICLR lists 8, other lists 9) | rule text
+   A: FlipNet: Fourier Lipschitz Smooth Policy Network for Reinforcement Learning
+   B: LipsNet++: Unifying Filter and Controller into a Policy Network
+[56] ICLR 2025 -> icml 2025 | sim 0.46 | shared authors 4 (ICLR lists 4, other lists 4) | rule text
+   A: Multidimensional Trajectory Optimization for Flow and Diffusion
+   B: Multidimensional Adaptive Coefficient for Inference Trajectory Optimization in Flow and Diffusion
+[57] ICLR 2025 -> iclr 2026 | sim 0.50 | shared authors 8 (ICLR lists 8, other lists 12) | rule text
+   A: Training on test proteins improves fitness, structure, and function prediction
+   B: One protein is all you need
+[58] ICLR 2025 -> icml 2025 | sim 0.48 | shared authors 3 (ICLR lists 6, other lists 3) | rule text
+   A: Dynamic Taylor Convolutional Neural Network for Few-Shot Point Cloud Semantic Segmentation
+   B: DyPolySeg: Taylor Series-Inspired Dynamic Polynomial Fitting Network for Few-shot Point Cloud Semantic Segmentation
+[59] ICLR 2025 -> icml 2026 | sim 0.51 | shared authors 3 (ICLR lists 3, other lists 4) | rule text
+   A: Integrated Multi-system Prediction via Equilibrium State Evaluation
+   B: Once-for-All: Scalable Simultaneous Forecasting via Equilibrium State Estimation
+[60] ICLR 2025 -> icml 2026 | sim 0.49 | shared authors 5 (ICLR lists 6, other lists 7) | rule text
+   A: Emergence of Hierarchical Emotion Representations in Large Language Models
+   B: Emergence of Hierarchical Emotion Organization in Large Language Models
+===== NEAR 0.35-0.45, shared author, not matched: sample 40 of 516
+[1] ICLR 2021 -> iclr 2023 | sim 0.39 | shared authors 3 (ICLR lists 5, other lists 5) | rule text
+   A: A framework for learned CountSketch
+   B: Learning the Positions in CountSketch
+[2] ICLR 2021 -> emnlp 2021 | sim 0.43 | shared authors 3 (ICLR lists 3, other lists 3) | rule text
+   A: Later Span Adaptation for Language Understanding
+   B: Span Fine-tuning for Pre-trained Language Models
+[3] ICLR 2021 -> nips 2021 | sim 0.39 | shared authors 7 (ICLR lists 7, other lists 7) | rule text
+   A: BeBold: Exploration Beyond the Boundary of Explored Regions
+   B: NovelD: A Simple yet Effective Exploration Criterion
+[4] ICLR 2021 -> iclr 2023 | sim 0.42 | shared authors 3 (ICLR lists 3, other lists 3) | rule text
+   A: The Skill-Action Architecture: Learning Abstract Action Embeddings for Reinforcement Learning
+   B: HiT-MDP: Learning the SMDP option framework on MDPs with Hidden Temporal Embeddings
+[5] ICLR 2021 -> uai 2022 | sim 0.42 | shared authors 2 (ICLR lists 3, other lists 5) | rule text
+   A: Learning Robust Models by Countering Spurious Correlations
+   B: Toward learning human-aligned cross-domain robust models by countering misaligned features
+[6] ICLR 2021 -> iccv 2021 | sim 0.44 | shared authors 4 (ICLR lists 5, other lists 5) | rule text
+   A: Pre-Training by Completing Point Clouds
+   B: Unsupervised Point Cloud Pre-Training via Occlusion Completion
+[7] ICLR 2021 -> icml 2021 | sim 0.39 | shared authors 4 (ICLR lists 5, other lists 4) | rule text
+   A: Neural CDEs for Long Time Series via the Log-ODE Method
+   B: Neural Rough Differential Equations for Long Time Series
+[8] ICLR 2021 -> cvpr 2021 | sim 0.41 | shared authors 3 (ICLR lists 3, other lists 3) | rule text
+   A: How to Train Your Super-Net: An Analysis of Training Heuristics in Weight-Sharing NAS
+   B: Landmark Regularization: Ranking Guided Super-Net Training in Neural Architecture Search
+[9] ICLR 2022 -> nips 2023 | sim 0.35 | shared authors 3 (ICLR lists 10, other lists 8) | rule text
+   A: Learning Neural Causal Models with Active Interventions
+   B: Trust Your $\nabla$: Gradient-based Intervention Targeting for Causal Discovery
+[10] ICLR 2022 -> nips 2022 | sim 0.41 | shared authors 7 (ICLR lists 7, other lists 14) | rule text
+   A: Language Model Pre-training Improves Generalization in Policy Learning
+   B: Pre-Trained Language Models for Interactive Decision-Making
+[11] ICLR 2022 -> iclr 2023 | sim 0.44 | shared authors 2 (ICLR lists 4, other lists 3) | rule text
+   A: Transfer Learning for Bayesian HPO with End-to-End Meta-Features
+   B: Deep Ranking Ensembles for Hyperparameter Optimization
+[12] ICLR 2022 -> emnlp 2022 | sim 0.42 | shared authors 2 (ICLR lists 5, other lists 5) | rule text
+   A: Unit Ball Model for Embedding Hierarchical Structures in the Complex Hyperbolic Space
+   B: Complex Hyperbolic Knowledge Graph Embeddings with Fast Fourier Transform
+[13] ICLR 2023 -> kdd 2023 | sim 0.40 | shared authors 7 (ICLR lists 8, other lists 7) | rule text
+   A: Searching optimal adjustment features for treatment effect estimation
+   B: Treatment Effect Estimation with Adjustment Feature Selection
+[14] ICLR 2023 -> cvpr 2023 | sim 0.37 | shared authors 4 (ICLR lists 4, other lists 4) | rule text
+   A: Rethinking Data Augmentation for Improving Transferable Targeted Attacks
+   B: Enhancing the Self-Universality for Transferable Targeted Attacks
+[15] ICLR 2023 -> icml 2023 | sim 0.41 | shared authors 3 (ICLR lists 3, other lists 3) | rule text
+   A: Continual Pre-trainer is an Incremental Model Generalizer
+   B: Continual Learners are Incremental Model Generalizers
+[16] ICLR 2023 -> iclr 2025 | sim 0.35 | shared authors 2 (ICLR lists 2, other lists 2) | rule text
+   A: MotifExplainer: a Motif-based Graph Neural Network Explainer
+   B: MAGE: Model-Level Graph Neural Networks Explanations via Motif-based Graph Generation
+[17] ICLR 2023 -> nips 2025 | sim 0.39 | shared authors 7 (ICLR lists 8, other lists 7) | rule text
+   A: Interpreting Distributional Reinforcement Learning: A Regularization Perspective
+   B: Intrinsic Benefits of Categorical Distributional Loss: Uncertainty-aware Regularized Exploration in Reinforcement Learning
+[18] ICLR 2023 -> kdd 2023 | sim 0.38 | shared authors 1 (ICLR lists 1, other lists 5) | rule text
+   A: Very Large Scale Multi-Agent Reinforcement Learning with Graph Attention Mean Field
+   B: GAT-MF: Graph Attention Mean Field for Very Large Scale Multi-Agent Reinforcement Learning
+[19] ICLR 2023 -> icml 2023 | sim 0.37 | shared authors 6 (ICLR lists 6, other lists 6) | rule text
+   A: Variational Reparametrized Policy Learning with Differentiable Physics
+   B: Reparameterized Policy Learning for Multimodal Trajectory Optimization
+[20] ICLR 2024 -> icml 2024 | sim 0.41 | shared authors 4 (ICLR lists 4, other lists 4) | rule text
+   A: Uncertainty Quantification Using a Codebook of Encoders
+   B: A Rate-Distortion View of Uncertainty Quantification
+[21] ICLR 2024 -> aaai 2025 | sim 0.44 | shared authors 3 (ICLR lists 3, other lists 3) | rule text
+   A: The Distributional Reward Critic Architecture for Reinforcement Learning Under Confusion Matrix Reward Perturbations
+   B: The Distributional Reward Critic Framework for Reinforcement Learning Under Perturbed Rewards
+[22] ICLR 2024 -> nips 2025 | sim 0.41 | shared authors 1 (ICLR lists 5, other lists 4) | rule text
+   A: Rethinking Actor-Critic: Successive Actors for Critic Maximization
+   B: Actor-Free Continuous Control via Structurally Maximizable Q-Functions
+[23] ICLR 2024 -> eccv 2024 | sim 0.44 | shared authors 4 (ICLR lists 6, other lists 5) | rule text
+   A: Debias the Training of Diffusion Models
+   B: Unmasking Bias in Diffusion Model Training
+[24] ICLR 2024 -> acl 2025 | sim 0.36 | shared authors 1 (ICLR lists 5, other lists 3) | rule text
+   A: Generative Retrieval with Large Language Models
+   B: MindRef: Mimicking Human Memory for Hierarchical Reference Retrieval with Fine-Grained Location Awareness
+[25] ICLR 2024 -> acl 2024 | sim 0.43 | shared authors 5 (ICLR lists 5, other lists 5) | rule text
+   A: Make Small Data Great Again: Learning from Partially Annotated Data via Policy Gradient for Multi-Label Classification Tasks
+   B: Combining Supervised Learning and Reinforcement Learning for Multi-Label Classification Tasks with Partial Labels
+[26] ICLR 2024 -> aaai 2025 | sim 0.41 | shared authors 2 (ICLR lists 4, other lists 5) | rule text
+   A: 3D Autoencoding Diffusion Model for Molecule Interpolation and Manipulation
+   B: Learning Disentangled Equivariant Representation for Explicitly Controllable 3D Molecule Generation
+[27] ICLR 2024 -> nips 2026 | sim 0.37 | shared authors 1 (ICLR lists 3, other lists 4) | rule text
+   A: Achieving Minimax Optimal Sample Complexity of Offline Reinforcement Learning: A DRO-Based Approach
+   B: Improved Sample Complexity of Robust Reinforcement Learning with KL Uncertainty Sets
+[28] ICLR 2024 -> acl 2025 | sim 0.39 | shared authors 5 (ICLR lists 7, other lists 8) | rule text
+   A: AMPipe: Accelerating MoE Model Training with Intra-Block Pipelining
+   B: FoldMoE: Efficient Long Sequence MoE Training via Attention-MoE Pipelining
+[29] ICLR 2025 -> nips 2025 | sim 0.38 | shared authors 2 (ICLR lists 2, other lists 2) | rule text
+   A: SPLR: A Spiking Neural Network for Long-Range Temporal Dependency Learning
+   B: FLAME: Fast Long-context Adaptive Memory for Event-based Vision
+[30] ICLR 2025 -> colm 2025 | sim 0.36 | shared authors 3 (ICLR lists 4, other lists 3) | rule text
+   A: MathCAMPS: Fine-grained Synthesis of Mathematical Problems From Human Curricula
+   B: From Next-Token to Mathematics: The Learning Dynamics of Mathematical Reasoning in Language Models
+[31] ICLR 2025 -> icml 2025 | sim 0.37 | shared authors 2 (ICLR lists 6, other lists 4) | rule text
+   A: Manifold K-means with $\ell_{2,p}$-Norm Maximization
+   B: Unified K-Means Clustering with Label-Guided Manifold Learning
+[32] ICLR 2025 -> icml 2025 | sim 0.44 | shared authors 3 (ICLR lists 3, other lists 3) | rule text
+   A: Branches: A Fast Dynamic Programming and Branch & Bound Algorithm for Optimal Decision Trees
+   B: Branches: Efficiently Seeking Optimal Sparse Decision Trees via AO*
+[33] ICLR 2025 -> nips 2025 | sim 0.44 | shared authors 4 (ICLR lists 4, other lists 4) | rule text
+   A: YOSO: You-Only-Sample-Once via Compressed Sensing for Graph Neural Network Training
+   B: You Only Spectralize Once: Taking a Spectral Detour to Accelerate Graph Neural Network
+[34] ICLR 2025 -> iccv 2025 | sim 0.42 | shared authors 9 (ICLR lists 10, other lists 10) | rule text
+   A: ControlMM: Controllable Masked Motion Generation
+   B: MaskControl: Spatio-Temporal Control for Masked Motion Synthesis
+[35] ICLR 2025 -> nips 2026 | sim 0.35 | shared authors 1 (ICLR lists 1, other lists 1) | rule text
+   A: Towards Efficient and Accurate Identification of Memorization in Deep Models
+   B: Is Memorization Actually Necessary for Generalization
+[36] ICLR 2025 -> iclr 2026 | sim 0.43 | shared authors 5 (ICLR lists 5, other lists 5) | rule text
+   A: Learning equivariant tensor functions with applications to sparse vector recovery
+   B: Tensor learning with orthogonal, Lorentz, and symplectic symmetries
+[37] ICLR 2025 -> icml 2026 | sim 0.45 | shared authors 4 (ICLR lists 4, other lists 4) | rule text
+   A: Canonic Signed Spike Coding for Efficient Spiking Neural Networks
+   B: Temporal Weighted Encoding: Towards Maximal-Capacity Spike Coding for ANN–SNN Conversion
+[38] ICLR 2025 -> icml 2026 | sim 0.41 | shared authors 7 (ICLR lists 7, other lists 8) | rule text
+   A: Identification of Nonparametric Dynamic Causal Model and Latent Process for Climate Analysis
+   B: Learning General Causal Structures with Hidden Dynamic Process for Climate Analysis
+[39] ICLR 2025 -> acl 2025 | sim 0.36 | shared authors 3 (ICLR lists 4, other lists 5) | rule text
+   A: BMLM: Bidirectional Large Language Model for Multi-Task Spoken Language Understanding: Better and Faster
+   B: ECLM: Entity Level Language Model for Spoken Language Understanding with Chain of Intent
+[40] ICLR 2025 -> nips 2025 | sim 0.44 | shared authors 5 (ICLR lists 5, other lists 6) | rule text
+   A: On the utility of Equivariance and Symmetry Breaking in Deep learning architectures on point clouds
+   B: Probing Equivariance and Symmetry Breaking in Convolutional Networks
+===== SIMILAR >=0.55, no shared author, authors known both sides: sample 8 of 8
+[1] ICLR 2021 -> icml 2021 | sim 0.67 | shared authors 0 (ICLR lists 2, other lists 3) | rule text
+   A: Grounding Language to Entities for Generalization in Reinforcement Learning
+   B: Grounding Language to Entities and Dynamics for Generalization in Reinforcement Learning
+[2] ICLR 2022 -> icml 2022 | sim 0.91 | shared authors 0 (ICLR lists 1, other lists 1) | rule text
+   A: Transformers are Meta-Reinforcement Learners
+   B: Transformers are Meta-Reinforcement Learners
+[3] ICLR 2023 -> iccv 2023 | sim 0.55 | shared authors 0 (ICLR lists 4, other lists 4) | rule text
+   A: A Benchmark Dataset for Learning from Label Proportions
+   B: MixBag: Bag-Level Data Augmentation for Learning from Label Proportions
+[4] ICLR 2023 -> uai 2023 | sim 0.88 | shared authors 0 (ICLR lists 4, other lists 4) | rule text
+   A: A deep top-down approach to hierarchically coherent probabilistic forecasting
+   B: Dirichlet Proportions Model for Hierarchically Coherent Probabilistic Forecasting
+[5] ICLR 2024 -> eccv 2024 | sim 1.00 | shared authors 0 (ICLR lists 4, other lists 4) | rule text
+   A: Revisiting Supervision for Continual Representation Learning
+   B: Revisiting Supervision for Continual Representation Learning
+[6] ICLR 2024 -> eccv 2024 | sim 0.95 | shared authors 0 (ICLR lists 2, other lists 2) | rule text
+   A: LNL+K: Enhancing Learning with Noisy Labels Through Noise Source Knowledge Integration
+   B: LNL+K: Enhancing Learning with Noisy Labels Through Noise Source Knowledge Integration
+[7] ICLR 2024 -> eccv 2024 | sim 0.73 | shared authors 0 (ICLR lists 3, other lists 3) | rule text
+   A: Towards Reliable Evaluation and Fast Training of Robust Semantic Segmentation Models
+   B: Towards Reliable Evaluation and Fast Training of Robust Semantic Segmentation Models
+[8] ICLR 2024 -> eccv 2024 | sim 0.93 | shared authors 0 (ICLR lists 4, other lists 4) | rule text
+   A: SAIR: LEARNING SEMANTIC-AWARE IMPLICIT REPRESENTATION
+   B: SAIR: Learning Semantic-aware Implicit Representation

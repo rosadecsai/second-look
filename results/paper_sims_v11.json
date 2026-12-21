@@ -1,0 +1,114 @@
+{
+ "talk_normal": {
+  "share_revised": 0.460844,
+  "corr_M0_D": 0.3884295469083008,
+  "lambda_star": -2.7594713760031118,
+  "linear": {
+   "corr_Y_D": 0.13558049758797797,
+   "first_look_point": 0.6162700192868884,
+   "revised_point": -0.0036027242970223,
+   "lambda": -0.00584601584414436,
+   "revised_point_given_all_first_ratings": -0.03976267894664663
+  },
+  "binary": {
+   "corr_Y_D": 0.11931382068830734,
+   "first_look_point": 0.11462366509551274,
+   "revised_point": -0.0193112764779807,
+   "lambda": -0.16847547547785308,
+   "revised_point_given_all_first_ratings": -0.004751195900272135
+  }
+ },
+ "talk_heavy-tailed": {
+  "share_revised": 0.42725,
+  "corr_M0_D": 0.2867441419060487,
+  "lambda_star": -2.0949793585251375,
+  "linear": {
+   "corr_Y_D": 0.12913295153550208,
+   "first_look_point": 0.6339684389658055,
+   "revised_point": 0.3836646907087328,
+   "lambda": 0.6051794807555502,
+   "revised_point_given_all_first_ratings": -0.008794990826159962
+  },
+  "binary": {
+   "corr_Y_D": 0.11281596682370122,
+   "first_look_point": 0.11794109687644638,
+   "revised_point": 0.050118750688574736,
+   "lambda": 0.42494730010081655,
+   "revised_point_given_all_first_ratings": -0.0055594691367474944
+  }
+ },
+ "chair": [
+  {
+   "true_value": 1.0,
+   "link": 0.0,
+   "decisions_agree_with_scores": 0.871,
+   "all_papers": 1.002,
+   "within_decision": 1.002,
+   "rejected_only": 0.986,
+   "equal_final_score_difference": 0.0031,
+   "true_difference": 0.0,
+   "far_below_bar": 0.995,
+   "share_far": 0.324
+  },
+  {
+   "true_value": 1.0,
+   "link": 0.2,
+   "decisions_agree_with_scores": 0.871,
+   "all_papers": 1.0,
+   "within_decision": 1.001,
+   "rejected_only": 0.955,
+   "equal_final_score_difference": 0.0023,
+   "true_difference": 0.0,
+   "far_below_bar": 1.011,
+   "share_far": 0.324
+  },
+  {
+   "true_value": 1.0,
+   "link": 0.4,
+   "decisions_agree_with_scores": 0.871,
+   "all_papers": 0.994,
+   "within_decision": 0.991,
+   "rejected_only": 0.895,
+   "equal_final_score_difference": -0.0002,
+   "true_difference": 0.0,
+   "far_below_bar": 1.012,
+   "share_far": 0.324
+  },
+  {
+   "true_value": 0.5,
+   "link": 0.0,
+   "decisions_agree_with_scores": 0.871,
+   "all_papers": 0.493,
+   "within_decision": 0.495,
+   "rejected_only": 0.488,
+   "equal_final_score_difference": -0.1759,
+   "true_difference": -0.175,
+   "far_below_bar": 0.481,
+   "share_far": 0.324
+  },
+  {
+   "true_value": 0.5,
+   "link": 0.2,
+   "decisions_agree_with_scores": 0.871,
+   "all_papers": 0.499,
+   "within_decision": 0.354,
+   "rejected_only": 0.313,
+   "equal_final_score_difference": -0.1745,
+   "true_difference": -0.175,
+   "far_below_bar": 0.47,
+   "share_far": 0.324
+  },
+  {
+   "true_value": 0.5,
+   "link": 0.4,
+   "decisions_agree_with_scores": 0.871,
+   "all_papers": 0.502,
+   "within_decision": 0.092,
+   "rejected_only": 0.065,
+   "equal_final_score_difference": -0.1733,
+   "true_difference": -0.175,
+   "far_below_bar": 0.483,
+   "share_far": 0.324
+  }
+ ]
+}

@@ -1,0 +1,110 @@
+{
+ "all": {
+  "n_accepted": 9241,
+  "n_rejected": 13469,
+  "revised_point_accepted": [
+   0.009,
+   -0.07,
+   0.082
+  ],
+  "revised_point_rejected": [
+   0.281,
+   0.213,
+   0.347
+  ],
+  "difference_revised_point": [
+   0.272,
+   0.162,
+   0.368
+  ],
+  "value_accepted": [
+   0.038,
+   -0.375,
+   0.32
+  ],
+  "value_rejected": [
+   0.568,
+   0.424,
+   0.711
+  ],
+  "difference_value": [
+   0.529,
+   0.199,
+   0.948
+  ],
+  "share_draws_rejected_above_accepted": 1.0,
+  "share_draws_revised_point_rejected_above": 1.0
+ },
+ "far_from_the_bar": {
+  "n_accepted": 2927,
+  "n_rejected": 6775,
+  "revised_point_accepted": [
+   0.043,
+   -0.162,
+   0.224
+  ],
+  "revised_point_rejected": [
+   0.32,
+   0.197,
+   0.446
+  ],
+  "difference_revised_point": [
+   0.276,
+   0.044,
+   0.512
+  ],
+  "value_accepted": [
+   0.145,
+   -1.499,
+   0.507
+  ],
+  "value_rejected": [
+   0.686,
+   0.428,
+   0.951
+  ],
+  "difference_value": [
+   0.541,
+   0.067,
+   2.269
+  ],
+  "share_draws_rejected_above_accepted": 0.991,
+  "share_draws_revised_point_rejected_above": 0.992
+ },
+ "located_only": {
+  "n_accepted": 8843,
+  "n_rejected": 8880,
+  "revised_point_accepted": [
+   0.011,
+   -0.058,
+   0.076
+  ],
+  "revised_point_rejected": [
+   0.238,
+   0.163,
+   0.316
+  ],
+  "difference_revised_point": [
+   0.227,
+   0.129,
+   0.326
+  ],
+  "value_accepted": [
+   0.053,
+   -0.331,
+   0.32
+  ],
+  "value_rejected": [
+   0.564,
+   0.38,
+   0.753
+  ],
+  "difference_value": [
+   0.511,
+   0.178,
+   0.926
+  ],
+  "share_draws_rejected_above_accepted": 1.0,
+  "share_draws_revised_point_rejected_above": 1.0
+ }
+}
