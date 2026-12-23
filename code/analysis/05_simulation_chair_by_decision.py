@@ -1,5 +1,5 @@
 """Simulation of a chair with private information, estimated within decision categories
-(Appendix A, table of simulations).  Reads output/paper_sims_v11.json (script 02).
+(Supplementary Section S3, Table S2).  Reads output/paper_sims_v11.json (script 02).
 
 Writes output/paper_sims_v13.json.
 

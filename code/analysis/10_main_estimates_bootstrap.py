@@ -1,4 +1,4 @@
-"""Main estimates (Tables 3, 4 and C.1, Figure 2): value of a gained point
+"""Main estimates (Tables 1, 2 and S4, Figure 2): value of a gained point
 for later acceptance and for citations, with and without controls, and the difference at
 equal final score; 1,000 bootstrap replications of papers stratified by edition.  Takes
 about five minutes.

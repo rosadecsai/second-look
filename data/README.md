@@ -70,4 +70,4 @@ From Kargaran et al. (2025). `rid` is the anonymous reviewer identifier of the p
 
 ## `match_validation_sample.txt`
 
-The random sample of pairs read to validate the matching rule (Section 4.3 of the article), with how each group of pairs was read.
+The random sample of pairs read to validate the matching rule (Section 4.3 of the article and Section S2 of its Supplementary material), with how each group of pairs was read.

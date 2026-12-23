@@ -1,4 +1,4 @@
-"""Simulations of Appendix A: talk without news when influence depends on the level of the
+"""Simulations of Supplementary Section S3: talk without news when influence depends on the level of the
 ratings, and a chair with private information that also predicts the yardstick.
 
 Writes output/paper_sims_v11.json.
